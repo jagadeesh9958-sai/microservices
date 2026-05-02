@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+.flask
+.flaskenv
+db/__pycache__/
+marks_service/__pycache__/
+result_service/__pycache__/
+student_service/__pycache__/
